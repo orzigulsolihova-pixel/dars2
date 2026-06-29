@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #ddd;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        h1 {
+            background-color: #00d2d3;
+            color: red;
+            text-align: center;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-top: 10px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        input[type="file"] {
+            border: 2px solid blue;
+            border-radius: 10px;
+            padding: 5px;
+            margin-top: 10px;
+        }
+
+        .section {
+            margin-top: 40px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .left {
+            margin-top: 20px;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Register</h1>
+
+    <div class="left">
+        <label>Ism</label>
+        <input type="text" placeholder="Ismingizni yozing"><br>
+
+        <label>Familiya</label>
+        <input type="text" placeholder="Familyangizni yozing"><br>
+
+        <label>Yosh</label>
+        <input type="text" placeholder="Yoshingizni yozing"><br>
+
+        <label>Email</label>
+        <input type="email" placeholder="Email yozing"><br>
+
+        <label>Rasmingiz</label>
+        <input type="file"><br>
+
+        <label>Parol</label>
+        <input type="password" placeholder="Parol yozing"><br>
+
+        <label>Yil</label>
+        <input type="date"><br>
+    </div>
+
+    <div class="section">Oilalimisiz?</div>
+
+    <div class="left">
+        <label>Ha</label>
+        <input type="radio" name="oila"><br>
+
+        <label>Yo'q</label>
+        <input type="radio" name="oila">
+    </div>
+
+    <div class="section">Qiziqadigan fanlaring</div>
+
+    <div class="left">
+        <label>Matematika</label>
+        <input type="checkbox"><br>
+
+        <label>Fizika</label>
+        <input type="checkbox"><br>
+
+        <label>Kimyo</label>
+        <input type="checkbox"><br>
+    </div>
+
+    <button>Yuborish</button>
+
+</div>
+
+</body>
+</html>
